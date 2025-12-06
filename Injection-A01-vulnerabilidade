@@ -1,0 +1,7 @@
+Injection é uma vulnerabilidade que consiste em o usuário mandar dados para o sistema  e o sistema não validar e nem ver se está de acordo com as regras.
+Quando isso acontece,o atacante consegue injetar comandos maliciosos que o sistema acaba executando achando que é legítimos, (o sistema espera texto / mais o invasor envia comandos).
+Isso acontece,porque o backend: não válida entradas, concatena strings direto na query, confia  cegamente no input (entrada) 
+Exemplos de input maliciosos: ' OR 1=1---  essa ação pode permetir acesso a contas, bypass e exposição de dados.
+Tipos de injections: SQL Injection, Command injection, LDAP injection, XPath injection, ORM injection, Template injection.
+Impactos possíveis : Roubos de dados, alteração de informações, acesso indevido, execução de comandos no servidor e comprometimento total da aplicação.
+Como se proteger: Usar prepared statemends, nunca concatenar strings em queries, validar e sanetizar entradas, usar ORMS bem configurados e aplicar WAF quando possível.
